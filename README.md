@@ -1,21 +1,25 @@
-The Cinematic Escape ✨
-📝 Présentation du Projet
-Ce projet est une plateforme de narration visuelle conçue comme un moteur de rêve numérique. Il permet aux utilisateurs de transformer leurs objectifs et souvenirs en expériences immersives inspirées par l'esthétique de l'animation (Anime/Studio Ghibli).
+# 🎬 The Cinematic Escape - Projet E-Commerce Laravel
 
-Ce dépôt constitue le rendu officiel conformément au cahier des charges fourni par [Nom de la Professeure].
+## 📌 Présentation
+Ce projet est réalisé dans le cadre du module **Programmation Web 2 (DS2)** à l'ESSECT Montfleury. 
+Il s'agit d'une plateforme de vente de services cinématographiques personnalisés, transformant les souvenirs et objectifs des utilisateurs en récits visuels immersifs (esthétique Anime/Studio Ghibli).
 
-🎯 Réponse aux besoins du Cahier des Charges
-Besoin 1 (ex: Gestion utilisateur) : Implémentation d'un système de profil pour la personnalisation des scénarios.
+## 🛠️ Stack Technique
+- **Framework :** Laravel 10/11
+- **Base de données :** MySQL (XAMPP/WAMP)
+- **Frontend :** Blade & Tailwind CSS / Bootstrap
+- **Architecture :** MVC (Model-View-Controller)
 
-Besoin 2 (ex: Base de données) : Modélisation SQL pour stocker les récits et les préférences visuelles.
+## 📋 Fonctionnalités implémentées (Cahier des charges)
+- [x] **Authentification complète** (Middleware, Sessions, Profil).
+- [x] **Catalogue dynamique** : Recherche et filtrage par styles cinématographiques.
+- [x] **Gestion du Panier** : Ajout et modification de services personnalisés.
+- [x] **Commandes** : Tunnel d'achat et historique des expériences commandées.
+- [x] **Évaluations** : Système de feedback sur les créations.
 
-Besoin 3 (ex: Dynamisme) : Interface interactive développée avec [PHP/Laravel/JS] permettant de visualiser les "scénarios sur mesure".
-
-🚀 Technologies utilisées
-Backend : PHP (Laravel ou Natif)
-
-Frontend : Blade, CSS, Tailwind/Bootstrap
-
-Base de données : MySQL
-
-Concept Visuel : Digital Storytelling & Anime Aesthetics
+## 🚀 Installation
+1. `git clone [URL_DU_DEPOT]`
+2. `composer install`
+3. `cp .env.example .env` (Configuration de la DB)
+4. `php artisan key:generate`
+5. `php artisan migrate --seed`
